@@ -1,0 +1,4 @@
+# Netlify: the files here are already built; just serve them.
+[build]
+  publish = "."
+  command = ""
